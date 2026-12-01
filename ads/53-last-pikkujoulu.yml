@@ -13,7 +13,6 @@ end: '2026-12-05T23:59:00+02:00'
 targeting:
   radius_km: 15
   age_min: 25
-  age_max: 45
   platforms:
   - facebook
   - instagram
