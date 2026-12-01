@@ -1,5 +1,3 @@
-# Last-call pikkujoulu ad on the real 53 reel. Approved by Christoffer 22 Nov 2026
-# ("those three can be turned into ads once they are live"); runs 1-5 Dec.
 name: DD Last pikkujoulu 1-5 Dec
 approved: true
 creative: post_cta
@@ -22,3 +20,5 @@ targeting:
   advantage_audience: true
 ads:
 - post: 53-last-pikkujoulu
+ids:
+  campaign: '120249594068860434'
