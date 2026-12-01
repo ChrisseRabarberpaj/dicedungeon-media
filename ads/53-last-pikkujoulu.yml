@@ -19,5 +19,10 @@ targeting:
   advantage_audience: true
 ads:
 - post: 53-last-pikkujoulu
+  fb_post_id: '727370017119939_122197978190933048'
+  video_id: '2377179359763166'
+  ig_media_id: '18012511016782026'
 ids:
   campaign: '120249594068860434'
+  adset: '120249594083180434'
+  ad:53-last-pikkujoulu: '120249594085090434'
