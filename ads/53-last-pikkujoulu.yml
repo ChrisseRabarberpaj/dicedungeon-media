@@ -1,0 +1,24 @@
+# Last-call pikkujoulu ad on the real 53 reel. Approved by Christoffer 22 Nov 2026
+# ("those three can be turned into ads once they are live"); runs 1-5 Dec.
+name: DD Last pikkujoulu 1-5 Dec
+approved: true
+creative: post_cta
+link: https://dicedungeon.fi/booking/
+cta: BOOK_NOW
+objective: OUTCOME_SALES
+optimization_goal: OFFSITE_CONVERSIONS
+conversion_event: QualityVisit
+destination_type: WEBSITE
+budget_eur: 25
+start: '2026-12-01T19:15:00+02:00'
+end: '2026-12-05T23:59:00+02:00'
+targeting:
+  radius_km: 15
+  age_min: 25
+  age_max: 45
+  platforms:
+  - facebook
+  - instagram
+  advantage_audience: true
+ads:
+- post: 53-last-pikkujoulu
