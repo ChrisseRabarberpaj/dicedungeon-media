@@ -1,6 +1,6 @@
 # Set approved: true (or tell Claude 'go') to let the workflow queue it.
 id: 55-gift-deadline
-approved: true
+approved: false
 channels:
 - instagram
 - facebook
@@ -13,5 +13,5 @@ text: |
 
   #dicedungeon #helsinki #dnd #ttrpg #lahjakortti #joululahja #christmasgift
 queued:
-  instagram: 6b031420846b0ee9079c49f2
-  facebook: 6b031420cc364169c168fb33
+  instagram: draft:6b031420846b0ee9079c49f2
+  facebook: draft:6b031420cc364169c168fb33
