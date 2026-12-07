@@ -1,0 +1,22 @@
+# Set approved: true (or tell Claude 'go') to let the workflow queue it.
+id: 59-film-day
+approved: false
+channels:
+- instagram
+- facebook
+when: '2026-12-07T18:00:00+02:00'
+media_note: Single image. Photo DSC01119 (unused in earlier posts) + text. Film day signup call.
+media:
+- media/posts/59-film-day.jpg
+text: |
+  Olin ihan liian myöhään liikkeellä, joten nyt ollaan virallisesti epätoivoisia.
+
+  Sunnuntaina 13.12. klo 13–17 kuvataan uutta promomateriaalia Dice Dungeonissa. Rolepeddlersin pelinjohtaja vetää D&D-pelin, ja tarvitsen pelaajia pöytään. Kokemusta ei tarvita.
+
+  Tarjolla ilmainen peli, ruokaa ja juomaa. Vastineeksi pääset promovideoon.
+
+  Ilmoittaudu: dicedungeon.fi/kuvaus tai laita viestiä. 7 paikkaa, nopeimmat pelaa.
+
+  I'm way too late finding players, so this is officially a desperate plea. Sunday 13 Dec, 13–17: free D&D game with a pro Game Master, free food and drinks, and you'll be in our new promo video. No experience needed. Sign up at dicedungeon.fi/kuvaus or send a message.
+
+  #dicedungeon #helsinki #dnd #dungeonsanddragons #roolipelit
