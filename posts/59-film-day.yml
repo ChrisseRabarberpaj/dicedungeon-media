@@ -5,9 +5,9 @@ channels:
 - instagram
 - facebook
 when: '2026-12-07T18:00:00+02:00'
-media_note: Single image. Photo DSC01119 (unused in earlier posts) + text. Film day signup call.
+media_note: Single image. Photo DSC00796 from the D&D shoot (unused in earlier posts) + text. Film day signup call.
 media:
-- media/posts/59-film-day.jpg
+- media/posts/59-film-day-v3.jpg
 text: |
   Olin ihan liian myöhään liikkeellä, joten nyt ollaan virallisesti epätoivoisia.
 
