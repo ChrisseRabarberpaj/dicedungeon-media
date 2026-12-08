@@ -1,0 +1,20 @@
+# Set approved: true (or tell Claude 'go') to let the workflow queue it.
+id: 60-film-day-shy
+approved: false
+channels:
+- instagram
+- facebook
+when: '2026-12-09T18:00:00+02:00'
+media_note: Single image. Photo DSC00851 from the D&D shoot (praying hands, unused in earlier posts) + text. Second film day signup call.
+media:
+- media/posts/60-film-day-shy.jpg
+text: |
+  Okei, vielä yksi yritys. Kaksi rohkeaa on jo ilmoittautunut sunnuntain kuvauspäivään, kiitos teille! Pöytään mahtuu vielä viisi.
+
+  Älä ujostele, auta veljeä pulassa. Ilmainen D&D-peli pelinjohtajan kanssa, ruokaa ja juomaa, ja pääset promovideoon. Kokemusta ei tarvita, ja kaverin saa ottaa mukaan.
+
+  Su 13.12. klo 13–17, Töölö. Ilmoittaudu linkistä biossa (dicedungeon.fi/kuvaus) tai laita DM.
+
+  Don't be shy, help a brother out. Two brave souls have signed up for Sunday's shoot, five seats left. Free D&D game with a pro Game Master, food and drinks, and you'll be in our promo video. No experience needed, bring a friend. Sun 13 Dec, 13–17. Link in bio (dicedungeon.fi/kuvaus) or send a DM.
+
+  #dicedungeon #helsinki #dnd #dungeonsanddragons #roolipelit
