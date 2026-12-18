@@ -1,0 +1,24 @@
+# A1 (plan Jan-Feb 2027): runs on the real post 63-room-changes. Created PAUSED; spends nothing until approved: true + activate.
+name: DD A1 Room changes with your story 5-14 Jan
+approved: false
+creative: post_cta
+link: https://dicedungeon.fi/booking/
+cta: BOOK_NOW
+objective: OUTCOME_SALES
+optimization_goal: OFFSITE_CONVERSIONS
+conversion_event: QualityVisit
+destination_type: WEBSITE
+budget_eur: 40
+start: '2027-01-05T19:00:00+02:00'
+end: '2027-01-14T23:59:00+02:00'
+targeting:
+  radius_km: 25
+  age_min: 20
+  age_max: 45
+  platforms:
+  - facebook
+  - instagram
+  advantage_audience: true
+ads:
+- post: 63-room-changes
+  fb_post_id: ''   # filled in once the post is live

@@ -1,0 +1,15 @@
+# Set approved: true (or tell Claude 'go') to let the workflow queue it.
+id: 63-room-changes
+approved: false
+channels:
+- instagram
+- facebook
+- tiktok
+when: '2027-01-05T18:00:00+02:00'
+media_note: 'Reel Ad #1 v7 (17.4 s), built in DaVinci Resolve. 13 Dec shoot: C0036, C0029, C0035, C0026 (per-shot grade). On-screen text in Almendra SC / Alegreya. Music DDjazz_18 @ 0:08, room sound underneath at about -22 dB. No drinks in shot, TikTok safe. Ad A1 runs on this post.'
+media:
+- media/posts/63-room-changes.mp4
+text: |
+  Huone vaihtuu tarinan mukana. / The room changes with your story: one tap on the tablet and the lights and sound follow. Tavern, forest, battle, night. A private game room in Töölö, six hours for 120 € Monday to Thursday. dicedungeon.fi/booking
+
+  #dicedungeon #helsinki #dnd #ttrpg #roolipelit #lautapelit #dungeonsanddragons

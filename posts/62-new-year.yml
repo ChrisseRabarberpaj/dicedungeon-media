@@ -1,0 +1,14 @@
+# Set approved: true (or tell Claude 'go') to let the workflow queue it.
+id: 62-new-year
+approved: false
+channels:
+- instagram
+- facebook
+when: '2027-01-01T12:00:00+02:00'
+media_note: Single image. Frame from C0010 @ 13 s (13 Dec shoot), d20 close-up. Graded S-Log2 LUT, 4:5. Not used in any reel.
+media:
+- media/posts/62-new-year.jpg
+text: |
+  Hyvää uutta vuotta! / Happy New Year. 2027: roll for initiative.
+
+  #dicedungeon #helsinki #hyvääuuttavuotta #dnd #ttrpg #roolipelit

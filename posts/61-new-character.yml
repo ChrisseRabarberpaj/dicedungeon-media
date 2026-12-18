@@ -1,0 +1,14 @@
+# Set approved: true (or tell Claude 'go') to let the workflow queue it.
+id: 61-new-character
+approved: false
+channels:
+- instagram
+- facebook
+when: '2026-12-29T18:00:00+02:00'
+media_note: Single image. Frame from C0009 @ 6 s (13 Dec shoot), GM reading a character sheet, Santa hat in front. Graded S-Log2 LUT, 4:5. Not used in any reel.
+media:
+- media/posts/61-new-character.jpg
+text: |
+  Välipäivien tärkein tehtävä: uusi hahmo vuodelle 2027. / The most important job between Christmas and New Year's: rolling up a new character for 2027. January weekdays are wide open, six hours for 120 € Monday to Thursday. dicedungeon.fi/booking
+
+  #dicedungeon #helsinki #dnd #ttrpg #roolipelit #dungeonsanddragons
