@@ -1,0 +1,16 @@
+# Set approved: true (or tell Claude 'go') to let the workflow queue it.
+id: 64-team-kickoff
+approved: false
+channels:
+- instagram
+- facebook
+when: '2027-01-08T18:00:00+02:00'
+media_note: 'Reel (17.6 s), company. 13 Dec shoot daylight: C0004 @3, C0016 @21.7, C0014 @0.5, C0004 @36.5, C0015 @26, C0004 @70.6, end card over C0016 @64.9. Per-shot S-Log2 LUT grade. Finnish on-screen text (Almendra SC / Alegreya). Music DDjazz_17 @ 0:10, room sound at about -24 dB under the music. A beer glass is visible in one shot, so no TikTok. Ad T1 runs on this post. Post by hand on LinkedIn the same day.'
+media:
+- media/posts/64-team-kickoff.mp4
+text: |
+  Tammikuun kick-off ilman PowerPointia? Pelinjohtaja vetää seikkailun, tiimi pelaa. Kokemusta ei tarvita, oma huone Töölössä. Tiimi-ilta 3 h 450 € + alv, tiimipäivä 5 h 600 € + alv, lasku jälkikäteen.
+
+  A January kick-off without slides: a Game Master runs the adventure, your team plays. No experience needed, a private room in Töölö, invoiced after. dicedungeon.fi/booking
+
+  #dicedungeon #helsinki #tyhy #tiimipäivä #kickoff #virkistyspäivä #teambuilding

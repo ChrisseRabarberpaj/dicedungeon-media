@@ -1,0 +1,25 @@
+# T1 (plan Jan-Feb 2027), company: runs on the real post 64-team-kickoff. Created PAUSED.
+# TODO before create: add interest targeting (HR / office / team building) to meta_ads.py, it only knows radius and age today.
+name: DD T1 Team kick-off 8-31 Jan
+approved: false
+creative: post_cta
+link: https://dicedungeon.fi/booking/
+cta: BOOK_NOW
+objective: OUTCOME_SALES
+optimization_goal: OFFSITE_CONVERSIONS
+conversion_event: QualityVisit
+destination_type: WEBSITE
+budget_eur: 80
+start: '2027-01-08T19:00:00+02:00'
+end: '2027-01-31T23:59:00+02:00'
+targeting:
+  radius_km: 30
+  age_min: 28
+  age_max: 55
+  platforms:
+  - facebook
+  - instagram
+  advantage_audience: true
+ads:
+- post: 64-team-kickoff
+  fb_post_id: ''
