@@ -6,7 +6,7 @@ channels:
 - facebook
 - tiktok
 when: '2026-12-27T18:00:00+02:00'
-media_note: 'Reel (19.4 s), live room sound, no music (music version kept as 67-meet-tom.mp4 in DD promo test). 13 Dec Rolepeddlers shoot: C0044 @29.8, C0062 @77.8, C0051 @56.0, C0062 @21.0, C0062 @86.5, C0041 @57.5, end card over C0062 @93.7. Shake-checked.'
+media_note: 'Reel (19.4 s), music version (DDjazz_07, room sound under it); live-sound version kept as 67-meet-tom-live.mp4 in DD promo test. 13 Dec Rolepeddlers shoot: C0044 @29.8, C0062 @77.8, C0051 @56.0, C0062 @21.0, C0062 @86.5, C0041 @57.5, end card over C0062 @93.7. Shake-checked.'
 media:
 - media/posts/67-meet-tom.mp4
 text: |
