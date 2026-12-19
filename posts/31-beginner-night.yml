@@ -6,15 +6,13 @@ channels:
 - facebook
 - tiktok
 when: '2027-01-29T18:00:00+02:00'
-media_note: "New reel (17.6 s), 13 Dec shoot, all warm shots: C0058 @17, C0042 @11, C0056 @20, C0093 @33, C0060 @105 (Tom), C0053 @29, end card over C0053 @4. Music DDjazz_01 @ 0:08. Shake-checked."
+media_note: 'New reel (17.6 s), 13 Dec shoot, all warm shots: C0058 @17, C0042 @11, C0056 @20, C0093 @33, C0060 @105 (Tom), C0053 @29, end card over C0053 @4. Music DDjazz_01 @ 0:08. Shake-checked.'
 media:
 - media/posts/31-never-played.mp4
-text: 'Uusi vuosi, uusi harrastus? / Never played D&D? Good, it''s made for you. The Game Master explains the rules as you go, you decide what your character does, and the dice decide how it goes. Half Shot: 3 hours, up to 7 players, 450 € for the whole group. dicedungeon.fi/booking
-
+text: |
+  Uusi vuosi, uusi harrastus? / Never played D&D? You don't need to know the rules. You get a ready-made character, you say what they do, and the Game Master and the dice tell you how it goes. Three hours, one whole adventure. Half Shot: up to 7 players, 450 € for the whole group. dicedungeon.fi/booking
 
   #dicedungeon #helsinki #dnd #ttrpg #roolipelit #gamemaster
-
-  '
 queued:
   tiktok: draft:6ad6e6a3cba41b01405ccc1b
   instagram: draft:6ad6e93d2fcafd0f184cd120
