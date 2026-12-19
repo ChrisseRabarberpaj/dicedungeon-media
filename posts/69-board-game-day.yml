@@ -8,9 +8,10 @@ when: '2027-01-19T18:00:00+02:00'
 media_note: 'Photo card: Catan box on the table, board-game shoot C0913 @0.3 (720p, 4:5 crop), logo + Lautapelipäivä text. Needs the /kuvaus page updated for 24 Jan before it goes out.'
 media:
 - media/posts/69-board-game-day.jpg
-text: 'Lautapelipäivä sunnuntaina 24.1.! / Board game day, Sunday 24 Jan. We''re filming a new board game video and need players. Games, food and drinks are on us, our friend Elias knows the rules of pretty much every game on the shelf, and everyone who plays gets a free return visit. You''ll be on camera, that''s the deal. Sign up: dicedungeon.fi/kuvaus
-
+text: |
+  Lautapelipäivä sunnuntaina 24.1.! / Board game day, Sunday 24 Jan. We're filming a new board game video and need players. Games, food and drinks are on us, our friend Elias knows the rules of pretty much every game on the shelf, and everyone who plays gets a free return visit. You'll be on camera, that's the deal. Sign up: dicedungeon.fi/kuvaus
 
   #dicedungeon #helsinki #lautapelit #boardgames #lautapeli
-
-  '
+queued:
+  instagram: draft:6b269536b93d5bf2fbaac0bc
+  facebook: draft:6b2695367424fca923e45961
