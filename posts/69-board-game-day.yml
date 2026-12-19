@@ -1,6 +1,6 @@
 # Set approved: true (or tell Claude 'go') to let the workflow queue it.
 id: 69-board-game-day
-approved: false
+approved: true
 channels:
 - instagram
 - facebook
