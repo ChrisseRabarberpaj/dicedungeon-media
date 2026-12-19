@@ -1,0 +1,17 @@
+# Set approved: true (or tell Claude 'go') to let the workflow queue it.
+id: 70-hidden-in-toolo
+approved: false
+channels:
+- instagram
+- facebook
+- tiktok
+when: '2027-01-26T18:00:00+02:00'
+media_note: 'Reel (17.8 s), friends side: board-game shoot walk-in C0990 @0.3/7.0/15.6/22.0 (vertical phone take, unused), hallway 087_0042 @27.8, 087_0043 @21.6, end card over 087_0040 @0.4. House text style. Music DDjazz_21 @ 0:08.'
+media:
+- media/posts/70-hidden-in-toolo.mp4
+text: 'Piilossa Töölössä. / Hidden in Töölö: through the gate, across the courtyard, and the whole room is yours. Caloniuksenkatu 9, a short walk from the tram. Four hours from 90 € Monday to Thursday. dicedungeon.fi/booking
+
+
+  #dicedungeon #helsinki #töölö #lautapelit #boardgames #dnd #ttrpg
+
+  '
