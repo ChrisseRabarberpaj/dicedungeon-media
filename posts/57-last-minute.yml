@@ -5,11 +5,13 @@ channels:
 - instagram
 - facebook
 when: '2026-12-20T18:00:00+02:00'
-media_note: Single image. Photo Web_05 + gift card artwork.
+media_note: Single image. Three new gift cards (After Work, Weekend, Seikkailu 5 h) on blurred room.
 media:
-- media/posts/57-last-minute.jpg
+- media/posts/57-last-minute-v2.jpg
 text: |
-  Viime hetken lahja? / Last-minute gift sorted: a Dice Dungeon gift card lands in your inbox within minutes, ready to print or send on WhatsApp. dicedungeon.fi/lahjakortti
+  Viime hetken lahja? / Last-minute gift sorted. Dice Dungeon gift cards land in your inbox within minutes, ready to print or send on WhatsApp.
+
+  After Work 4 h (Mon–Thu) 90 € · Weekend 6 h (Fri–Sun) 200 € · Half Shot with a Game Master 450 € · One Shot 600 € · Big group 8–11 players 850 €. All options: dicedungeon.fi/lahjakortti
 
   #dicedungeon #helsinki #dnd #ttrpg #joululahja #lastminutegift
 queued:
