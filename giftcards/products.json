@@ -8,14 +8,34 @@
     "gm": false,
     "fi": {
       "head": "Viikonloppu 6 h",
-      "sub": "koko porukalle, mikä päivä tahansa",
-      "long": "6 tunnin pelikerta koko porukalle",
+      "sub": "koko porukalle, pe–su",
+      "long": "6 tunnin viikonloppupeli koko porukalle (pe–su)",
       "service": "Dice Dungeon 6 tuntia"
     },
     "en": {
       "head": "Weekend (6h)",
-      "sub": "the whole room, any day of the week",
-      "long": "a 6-hour session in the Dice Dungeon room for the whole group"
+      "sub": "the whole room, Friday to Sunday",
+      "long": "a 6-hour weekend session in the Dice Dungeon room for the whole group (Fri–Sun)"
+    },
+    "weekend": true
+  },
+  "aw4": {
+    "service_id": 12,
+    "service": "Dice Dungeon 4 hours (Mon–Thu)",
+    "price": 90,
+    "image": "aw4.jpg",
+    "pos": "50% 40%",
+    "gm": false,
+    "fi": {
+      "head": "After Work 4 h",
+      "sub": "koko porukalle, ma–to",
+      "long": "4 tunnin after work -pelikerta koko porukalle (ma–to)",
+      "service": "Dice Dungeon 4 tuntia (ma–to)"
+    },
+    "en": {
+      "head": "After Work (4h)",
+      "sub": "the whole room, Monday to Thursday",
+      "long": "a 4-hour after-work session in the Dice Dungeon room for the whole group (Mon–Thu)"
     }
   },
   "room6wd": {
@@ -48,15 +68,16 @@
     "gm": false,
     "fi": {
       "head": "12 h pelikerta",
-      "sub": "koko päivä koko porukalle",
-      "long": "12 tunnin pelipäivä koko porukalle",
+      "sub": "koko päivä koko porukalle, pe–su",
+      "long": "12 tunnin pelipäivä koko porukalle (pe–su)",
       "service": "Dice Dungeon 12 tuntia"
     },
     "en": {
       "head": "Full Day (12h)",
-      "sub": "a full day for the whole group",
-      "long": "a 12-hour day in the Dice Dungeon room for the whole group"
-    }
+      "sub": "a full day for the whole group, Fri–Sun",
+      "long": "a 12-hour day in the Dice Dungeon room for the whole group (Fri–Sun)"
+    },
+    "weekend": true
   },
   "gm3": {
     "service_id": 2,
@@ -94,6 +115,25 @@
       "head": "One Shot (5h)",
       "sub": "an adventure with a Game Master",
       "long": "a 5-hour adventure with a Game Master"
+    }
+  },
+  "gm5big": {
+    "service_id": 13,
+    "service": "One Shot Big Group (5 Hours, 8–11 Players)",
+    "price": 850,
+    "image": "gm5big.jpg",
+    "pos": "50% 50%",
+    "gm": true,
+    "fi": {
+      "head": "Iso porukka 5 h",
+      "sub": "seikkailu 8–11 pelaajalle pelinjohtajan kanssa",
+      "long": "5 tunnin seikkailu 8–11 pelaajalle pelinjohtajan kanssa",
+      "service": "One Shot isolle porukalle (8–11 pelaajaa)"
+    },
+    "en": {
+      "head": "Big Group (5h)",
+      "sub": "an adventure for 8–11 players with a Game Master",
+      "long": "a 5-hour adventure for 8 to 11 players with a Game Master"
     }
   }
 }

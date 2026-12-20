@@ -10,5 +10,9 @@
   "plink_1UWLojEhOamhdmxIDm6zLHQx": {"product": "gm5", "delivery": "digital", "url": "https://buy.stripe.com/3cIeVd2mp1xLaIv1wNfAc0c", "lang": "en"},
   "plink_1UWLsfEhOamhdmxIoX2efB8U": {"product": "gm5", "delivery": "post", "url": "https://buy.stripe.com/bJe9AT0ehdgt6sfb7nfAc0f", "lang": "en"},
   "plink_1Ueh4NEhOamhdmxIE8brTRO4": {"product": "room6wd", "delivery": "digital", "url": "https://buy.stripe.com/cNibJ18KN90d9ErfnDfAc0j", "lang": "en"},
-  "plink_1Ueh5QEhOamhdmxI0bTJafp7": {"product": "room6wd", "delivery": "post", "url": "https://buy.stripe.com/9B6aEXgdf2BPcQDb7nfAc0k", "lang": "en"}
+  "plink_1Ueh5QEhOamhdmxI0bTJafp7": {"product": "room6wd", "delivery": "post", "url": "https://buy.stripe.com/9B6aEXgdf2BPcQDb7nfAc0k", "lang": "en"},
+  "plink_1UohcpEhOamhdmxIVQGEDGVi": {"product": "aw4", "delivery": "digital", "url": "https://buy.stripe.com/8x29AT3qt2BPaIva3jfAc0m", "lang": "en"},
+  "plink_1UoheCEhOamhdmxICdJg5oz6": {"product": "aw4", "delivery": "post", "url": "https://buy.stripe.com/aFa6oHe57gsFg2PdfvfAc0n", "lang": "en"},
+  "plink_1UohfVEhOamhdmxIGdIocTDg": {"product": "gm5big", "delivery": "digital", "url": "https://buy.stripe.com/3cI14n2mpgsFaIv5N3fAc0o", "lang": "en"},
+  "plink_1UohggEhOamhdmxIftAl8f74": {"product": "gm5big", "delivery": "post", "url": "https://buy.stripe.com/9B6cN5bWZ3FT03RcbrfAc0p", "lang": "en"}
 }
