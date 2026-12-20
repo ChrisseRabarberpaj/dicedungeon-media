@@ -1,6 +1,6 @@
 # Set approved: true (or tell Claude 'go') to let the workflow queue it.
 id: 69-board-game-day
-approved: true
+approved: false
 channels:
 - instagram
 - facebook
@@ -13,5 +13,5 @@ text: |
 
   #dicedungeon #helsinki #lautapelit #boardgames #lautapeli
 queued:
-  instagram: 6b269536b93d5bf2fbaac0bc
-  facebook: 6b2695367424fca923e45961
+  instagram: draft:6b269536b93d5bf2fbaac0bc
+  facebook: draft:6b2695367424fca923e45961
